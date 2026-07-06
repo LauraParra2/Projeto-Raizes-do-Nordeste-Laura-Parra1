@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raízes do Nordeste</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- LGPD -->
+  <div id="lgpd-banner" class="lgpd">
+    <div class="lgpd-icon">🔒</div>
+    <div class="lgpd-text">
+      <h3>Seus dados, suas regras</h3>
+      <p>Usamos seus dados apenas com seu consentimento, conforme a LGPD.</p>
+    </div>
+    <div class="lgpd-buttons">
+      <button class="accept" onclick="aceitarLGPD()">Aceitar</button>
+      <button class="manage" onclick="gerenciarPreferencias()">Gerenciar</button>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo">🌿 Raízes do Nordeste</div>
+    <nav>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#promocoes">Promoções</a>
+      <a href="#fidelizacao">Fidelidade</a>
+      <button id="btn-login" onclick="abrirLogin()">Entrar 🔑</button>
+      <button id="btn-carrinho" onclick="verCarrinho()">🛒 Carrinho</button>
+    </nav>
+  </header>
+
+  <!-- Login -->
+  <section id="login" class="login hidden">
+    <h2>🔑 Acesse sua conta</h2>
+    <div class="login-box">
+      <input type="email" id="email" placeholder="📧 Email">
+      <input type="password" id="senha" placeholder="🔒 Senha">
+      <button class="btn-login" onclick="login()">Entrar</button>
+      <button class="btn-cadastro" onclick="cadastro()">Cadastrar</button>
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section class="banner">
+    <div class="banner-text">
+      <h1>Sabor de casa, na palma da mão</h1>
+      <p>Do cuscuz da manhã à tapioca da tarde. Peça pelo app ou aqui na web.</p>
+      <button onclick="mostrarCardapio()">Ver Cardápio</button>
+      <button class="outline">Como funciona</button>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section id="cardapio" class="hidden">
+    <h2>🍴 Cardápio</h2>
+    <div id="lista-cardapio" class="grid"></div>
+  </section>
+
+  <!-- Promoções -->
+  <section id="promocoes">
+    <h2>🎉 Promoções da Semana</h2>
+    <div class="promo">
+      <p>🌽 Semana do Cuscuz – Leve 2, pague 1!</p>
+      <p>☕ + 🍰 Café com Bolo – Combo especial R$ 12</p>
+    </div>
+  </section>
+
+  <!-- Carrinho -->
+  <section id="carrinho" class="hidden">
+    <h2>🛒 Carrinho</h2>
+    <div id="lista-carrinho"></div>
+    <p id="total"></p>
+    <button onclick="finalizarPedido()">Finalizar Pedido</button>
+  </section>
+
+  <!-- Pagamento -->
+  <section id="pagamento" class="hidden">
+    <h2>💳 Pagamento</h2>
+    <button onclick="pagar('Cartão')">💳 Cartão</button>
+    <button onclick="pagar('PIX')">⚡ PIX</button>
+    <button onclick="pagar('Boleto')">📄 Boleto</button>
+  </section>
+
+  <!-- Fidelização -->
+  <section id="fidelizacao" class="hidden">
+    <h2>🎁 Fidelidade</h2>
+    <p id="pontos">Você tem 0 pontos</p>
+    <button onclick="resgatarPremio()">Resgatar Prêmio</button>
+  </section>
+
+  <!-- Status -->
+  <section id="status" class="hidden">
+    <h2>📦 Status do Pedido</h2>
+    <p id="statusPedido">Preparando...</p>
+  </section>
+
+  <footer>
+    <p>© Desenvolvido por Laura Parra - RU:4832893</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

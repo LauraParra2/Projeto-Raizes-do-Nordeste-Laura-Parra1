@@ -1,0 +1,148 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  background: #fdf6f0;
+  color: #333;
+}
+
+/* Cabeçalho */
+header {
+  background: #6b3e26;
+  color: #fff;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+nav a {
+  margin: 0 20px;
+  color: #FFDAB9;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover { color: #FFA07A; }
+#btn-login, #btn-carrinho {
+  background: #FF8C00;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  color: #fff;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+#btn-carrinho { background: #2ecc71; }
+#btn-login:hover { background: #e67300; }
+#btn-carrinho:hover { background: #27ae60; }
+
+/* Banner */
+.banner {
+  background: linear-gradient(to right, #f4e1d2, #fff);
+  text-align: center;
+  padding: 80px 20px;
+}
+.banner h1 {
+  font-family: 'Merriweather', serif;
+  font-size: 2.8em;
+  color: #6b3e26;
+}
+.banner button {
+  margin: 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #FF8C00;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1em;
+  transition: 0.3s;
+}
+.banner button:hover { background: #e67300; }
+.banner .outline {
+  background: transparent;
+  border: 2px solid #FF8C00;
+  color: #FF8C00;
+}
+.banner .outline:hover {
+  background: #FF8C00;
+  color: #fff;
+}
+
+/* Seções */
+section {
+  margin: 40px auto;
+  padding: 30px;
+  max-width: 1000px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* Cardápio */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.2s;
+}
+.card:hover { transform: scale(1.05); }
+.card h3 {
+  margin: 10px 0;
+  font-family: 'Merriweather', serif;
+  color: #6b3e26;
+}
+.card p { font-weight: bold; color: #FF8C00; }
+.card button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 25px;
+  background: #FF8C00;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover { background: #e67300; }
+
+/* Carrinho, Pagamento, Fidelização */
+#carrinho button, #pagamento button, #fidelizacao button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#carrinho button { background: #FF8C00; color: #fff; }
+#pagamento button { background: #6b3e26; color: #fff; }
+#fidelizacao button { background: #2ecc71; color: #fff; }
+#carrinho button:hover { background: #e67300; }
+#pagamento button:hover { background: #4d2a1a; }
+#fidelizacao button:hover { background: #27ae60; }
+
+/* Status */
+#status p {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #6b3e26;
+  text-align: center;
+}
+
+/* Rodapé */
+footer {
+  background: #6b3e26;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
